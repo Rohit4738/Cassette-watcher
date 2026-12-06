@@ -1,7 +1,1398 @@
 {
-  "scannedAt": null,
-  "records": [],
-  "signals": [],
+  "scannedAt": "2026-12-06T10:28:19Z",
+  "records": [
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "8f80897c0b6e4e678fed08da169d44be",
+      "namespace": "247d4d4b4e424afd9b474334fe450a43",
+      "title": "Castlevania Anniversary Collection",
+      "description": "Konami's Castlevania Anniversary Collection traces the origins of the historic vampire franchise. Included is a unique eBook with details provided by developers, artists and others inspired by the Castlevania legacy which sheds a fresh light into the world of Castlevania.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "castlevania-anniversary-collection-a61f94",
+      "storeUrl": "https://store.epicgames.com/en-US/p/castlevania-anniversary-collection-a61f94",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-yex6f.jpg"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-z3ev6.png"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-z3ev6.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://a974aedb-01b6-40de-8d34-30eff0d0cd18?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F1ff2f74ba0ef4019b6905d8abe268819%2Fcastlevania-anniversary-collection-video-c696b.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1g4u6.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1545g.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-gd6a4.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1lizj.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1g64q.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-uu1ec.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 40
+        }
+      ]
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "921e40c4c69f4d728914ca2a4f0aa407",
+      "namespace": "35eda4ff87f94a7491dc28175b8f3b4f",
+      "title": "Eternal Threads",
+      "description": "Eternal Threads is a single-player, first-person story-driven puzzle game of time manipulation, choice and consequence.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "eternal-threads-197169",
+      "storeUrl": "https://store.epicgames.com/en-US/p/eternal-threads-197169",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1v92y.jpg"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1v92y.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-800eg.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-16x2g.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-r1qrk.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-9fnfu.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-8fytu.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-6rvxq.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vgq6.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-ge9mi.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 20
+        }
+      ]
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "be5600439b434624802764f704755cde",
+      "namespace": "708f57aaa04b42ef885be16c8288f0ac",
+      "title": "Ghostrunner 2",
+      "description": "Ghostrunner 2 is a hardcore FPP slasher set in a post-apocalyptic, cyberpunk world. Featuring everything fans loved about Ghostrunner plus incredible boss fights, new interactive story, thrilling motorbike levels, improved skills, and more cyber ninja action. ",
+      "offerType": "BASE_GAME",
+      "pageSlug": "ghostrunner-2",
+      "storeUrl": "https://store.epicgames.com/en-US/p/ghostrunner-2",
+      "keyImages": [
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S2_1200x1600-12ae7597b946ad94ac75680eb735be07"
+        },
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S1_2560x1440-15845148fae1d0cfd7f3e98c9b3ba6ba"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S2_1200x1600-12ae7597b946ad94ac75680eb735be07"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://1931e45e-70d0-4823-85a4-d39593c3ff9a?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F5e503b27f319477ebd4303d60e069090%2F5e503b27f319477ebd4303d60e069090-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://ca46848c-c26e-4d99-bdef-9d41d5f2559f?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2Fed0ba31ad61a438c8d80d05975180b15%2Fed0ba31ad61a438c8d80d05975180b15-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://d7919a5b-43a5-4a6d-8aba-777e4f66f1f8?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fegs-ghostrunner2prepurchase-onemorelevel-g1c-00-1920x1080-27d0ae2ab71f.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://15a5e9f2-4086-4ab5-82b9-777c77a7c261?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F6d84162a6de1461f962c5f5ea33db2f5%2F6d84162a6de1461f962c5f5ea33db2f5-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://c0f3dd5d-bb12-428e-a0cd-eb38541e2e7c?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fegs-ghostrunner2-onemorelevel-g1c-00-1920x1080-f0f56a309aa5.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://9a8802a0-650f-4553-a9ac-f3294e1f9d26?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F70f82850b17340348e9d1dd8519018fd%2F70f82850b17340348e9d1dd8519018fd-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://5122b661-f28a-4330-b403-495d724ac1a2?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fegs-ghostrunner2-onemorelevel-g1c-05-1920x1080-1ae969aee0d7.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://6f9e2465-e8b6-4735-8808-502476a8587e?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F1acb0a0d20aa4d78aadabe7c202baafc%2F1acb0a0d20aa4d78aadabe7c202baafc-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://e0527458-8877-4e38-bd6d-40d3e5a6e34e?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F7a55a62e5d904ffbb48a2893357060f3%2F7a55a62e5d904ffbb48a2893357060f3-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://d40fd24b-4ea8-42ec-8cb8-962d27ece0a9?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fgr2-ice-pack-thumbnail-1-1920x1080-64b14fe58c68.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-01-1920x1080-5493b66ead01.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-02-1920x1080-74cc50010c67.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-03-1920x1080-421cfd9a0d09.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-04-1920x1080-fb4dbd6081c2.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-05-1920x1080-55d93565053e.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-06-1920x1080-d0dfefe76936.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-07-1920x1080-d458f703bf23.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-08-1920x1080-63073919f374.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-17-1920x1080-4dfed8a31a75.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-18-1920x1080-56a05ae8720b.jpg"
+        }
+      ],
+      "categories": [
+        "applications",
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T17:00:00.000Z",
+          "endDate": "2027-01-07T23:59:00.000Z",
+          "discountPercentage": 20
+        }
+      ]
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "944b5b5d646d46bc92bc33edfe983d26",
+      "namespace": "ca3a9d16d131478c97fd56c138a6511a",
+      "title": "LISA: The Definitive Edition",
+      "description": "Explore Olathe and unmask its twisted secrets with LISA: The Definitive Edition, including the original narrative-driven RPG LISA: The Painful and its sequel LISA: The Joyful.",
+      "offerType": "BUNDLE",
+      "pageSlug": "lisa-the-definitive-edition",
+      "storeUrl": "https://store.epicgames.com/en-US/p/lisa-the-definitive-edition",
+      "keyImages": [
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/offer/ca3a9d16d131478c97fd56c138a6511a/EGS_LISATheDefinitiveEdition_DingalingProductions_Bundles_S2_1200x1600-4a9b4fc6e06e8aff136c1a3cf18292ae"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/offer/ca3a9d16d131478c97fd56c138a6511a/EGS_LISATheDefinitiveEdition_DingalingProductions_Bundles_S2_1200x1600-4a9b4fc6e06e8aff136c1a3cf18292ae"
+        },
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-s1-2560x1440-5be18c558828.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-00-1920x1080-ca083f9bf328.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-01-1920x1080-a4924ba033c3.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-02-1920x1080-a753f5b8f295.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-03-1920x1080-ab0427b7fae3.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-04-1920x1080-50eb52653117.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-05-1920x1080-bb3a11a15c86.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-06-1920x1080-205547358282.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-07-1920x1080-ad541db959bc.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-08-1920x1080-07c0f00261a9.jpg"
+        }
+      ],
+      "categories": [
+        "applications",
+        "bundles",
+        "bundles/games",
+        "freegames",
+        "games"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 55
+        }
+      ]
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "f967cff9761c4198b4e972cfd71e40d7",
+      "namespace": "e236e73a294b462d85715f5ba23a6346",
+      "title": "Monument Valley",
+      "description": "Embark on a journey of forgiveness through impossible environments and illusionary puzzles. Experience this meditative and calming puzzle game by manipulating monuments and creating evolving paths to explore new, surreal, and mysterious worlds.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "monument-valley-1d99d3",
+      "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-1d99d3",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-bp09k.jpg"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-bp09k.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://e2f4625d-33d9-428f-a50e-d6721fc00136?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2Fe56a7411805046d3b5b7253a6e4e0faa%2Fmonument-valley-video-war5h.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-ao6zf.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1akji.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-715qo.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1t8ws.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-rc6m0.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1bmbs.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-yj45y.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-wiww5.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 35
+        }
+      ]
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "641526672f1141f68b0c0d2ae293e523",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "description": "Mystery Game 1 - Holiday Sale 2026",
+      "offerType": "OTHERS",
+      "pageSlug": null,
+      "storeUrl": null,
+      "keyImages": [
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121"
+        },
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+        },
+        {
+          "type": "DieselStoreFrontWide",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25"
+        },
+        {
+          "type": "VaultClosed",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-2a6ef856b44a4833ab7363fe5789f471"
+        }
+      ],
+      "categories": [
+        "applications",
+        "freegames",
+        "freegames/vaulted",
+        "games"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2026-12-17T16:00:00.000Z",
+          "discountPercentage": 0
+        }
+      ]
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "namespace": "ca2e8ee2cacc4b69abd275a50422b010",
+      "title": "Strange Antiquities",
+      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "strange-antiquities-e37660",
+      "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1h02j.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://7bdd4da5-86b9-455d-bf9d-abb5c21747a2?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2Fd0e3b7c3690c485ca7a435d298262ab2%2Fstrange-antiquities-video-12tuh.png"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1xvxu.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1vcjj.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-rwswq.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-pshzx.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-138so.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1hk12.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1uhmp.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1n4us.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-3sker.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [
+        {
+          "startDate": "2026-12-03T16:00:00.000Z",
+          "endDate": "2026-12-10T16:00:00.000Z",
+          "discountPercentage": 0
+        }
+      ],
+      "upcomingOffers": []
+    },
+    {
+      "region": "IN",
+      "regionName": "India",
+      "id": "af6b823b8698465f9aedc3bddf2e8686",
+      "namespace": "bfb80547289b477193ce3b14d83cd292",
+      "title": "TerraScape",
+      "description": "Build gorgeous kingdoms on floating islands by strategically placing buildings in this cozy, medieval City-Puzzler. Discover secret combinations, take on monthly challenges and explore randomly generated maps in various single- and multiplayer game modes.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "terrascape-2b12b1",
+      "storeUrl": "https://store.epicgames.com/en-US/p/terrascape-2b12b1",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-x908b.png"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-x908b.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video.qs://875ab13f-fda5-4f32-8a1a-2edb930bf292?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2Fa740a2eed807469f88b9dff17e7cd3a3%2Fterrascape-video-edu4h.png"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-ywfxi.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-f0pne.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-1frq7.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-b1gmk.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-jefwt.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-hp00u.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-1lfgq.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-11die.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-1kz5c.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [
+        {
+          "startDate": "2026-11-21T16:00:00.000Z",
+          "endDate": "2026-12-21T16:00:00.000Z",
+          "discountPercentage": 70
+        }
+      ],
+      "upcomingOffers": []
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "8f80897c0b6e4e678fed08da169d44be",
+      "namespace": "247d4d4b4e424afd9b474334fe450a43",
+      "title": "Castlevania Anniversary Collection",
+      "description": "Konami's Castlevania Anniversary Collection traces the origins of the historic vampire franchise. Included is a unique eBook with details provided by developers, artists and others inspired by the Castlevania legacy which sheds a fresh light into the world of Castlevania.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "castlevania-anniversary-collection-a61f94",
+      "storeUrl": "https://store.epicgames.com/en-US/p/castlevania-anniversary-collection-a61f94",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-yex6f.jpg"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-z3ev6.png"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-z3ev6.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://a974aedb-01b6-40de-8d34-30eff0d0cd18?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F1ff2f74ba0ef4019b6905d8abe268819%2Fcastlevania-anniversary-collection-video-c696b.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1g4u6.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1545g.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-gd6a4.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1lizj.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1g64q.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-uu1ec.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 40
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "921e40c4c69f4d728914ca2a4f0aa407",
+      "namespace": "35eda4ff87f94a7491dc28175b8f3b4f",
+      "title": "Eternal Threads",
+      "description": "Eternal Threads is a single-player, first-person story-driven puzzle game of time manipulation, choice and consequence.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "eternal-threads-197169",
+      "storeUrl": "https://store.epicgames.com/en-US/p/eternal-threads-197169",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1v92y.jpg"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1v92y.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-800eg.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-16x2g.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-r1qrk.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-9fnfu.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-8fytu.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-6rvxq.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vgq6.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-ge9mi.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 20
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "be5600439b434624802764f704755cde",
+      "namespace": "708f57aaa04b42ef885be16c8288f0ac",
+      "title": "Ghostrunner 2",
+      "description": "Ghostrunner 2 is a hardcore FPP slasher set in a post-apocalyptic, cyberpunk world. Featuring everything fans loved about Ghostrunner plus incredible boss fights, new interactive story, thrilling motorbike levels, improved skills, and more cyber ninja action. ",
+      "offerType": "BASE_GAME",
+      "pageSlug": "ghostrunner-2",
+      "storeUrl": "https://store.epicgames.com/en-US/p/ghostrunner-2",
+      "keyImages": [
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S2_1200x1600-12ae7597b946ad94ac75680eb735be07"
+        },
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S1_2560x1440-15845148fae1d0cfd7f3e98c9b3ba6ba"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/offer/708f57aaa04b42ef885be16c8288f0ac/EGS_Ghostrunner2_OneMoreLevel_S2_1200x1600-12ae7597b946ad94ac75680eb735be07"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://1931e45e-70d0-4823-85a4-d39593c3ff9a?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F5e503b27f319477ebd4303d60e069090%2F5e503b27f319477ebd4303d60e069090-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://ca46848c-c26e-4d99-bdef-9d41d5f2559f?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2Fed0ba31ad61a438c8d80d05975180b15%2Fed0ba31ad61a438c8d80d05975180b15-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://d7919a5b-43a5-4a6d-8aba-777e4f66f1f8?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fegs-ghostrunner2prepurchase-onemorelevel-g1c-00-1920x1080-27d0ae2ab71f.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://15a5e9f2-4086-4ab5-82b9-777c77a7c261?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F6d84162a6de1461f962c5f5ea33db2f5%2F6d84162a6de1461f962c5f5ea33db2f5-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://c0f3dd5d-bb12-428e-a0cd-eb38541e2e7c?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fegs-ghostrunner2-onemorelevel-g1c-00-1920x1080-f0f56a309aa5.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://9a8802a0-650f-4553-a9ac-f3294e1f9d26?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F70f82850b17340348e9d1dd8519018fd%2F70f82850b17340348e9d1dd8519018fd-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://5122b661-f28a-4330-b403-495d724ac1a2?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fegs-ghostrunner2-onemorelevel-g1c-05-1920x1080-1ae969aee0d7.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://6f9e2465-e8b6-4735-8808-502476a8587e?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F1acb0a0d20aa4d78aadabe7c202baafc%2F1acb0a0d20aa4d78aadabe7c202baafc-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://e0527458-8877-4e38-bd6d-40d3e5a6e34e?cover=https%3A%2F%2Fmedia-cdn.epicgames.com%2F7a55a62e5d904ffbb48a2893357060f3%2F7a55a62e5d904ffbb48a2893357060f3-00001-thumb.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://d40fd24b-4ea8-42ec-8cb8-962d27ece0a9?cover=https%3A%2F%2Fcdn2.unrealengine.com%2Fgr2-ice-pack-thumbnail-1-1920x1080-64b14fe58c68.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-01-1920x1080-5493b66ead01.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-02-1920x1080-74cc50010c67.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-03-1920x1080-421cfd9a0d09.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-04-1920x1080-fb4dbd6081c2.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-05-1920x1080-55d93565053e.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-06-1920x1080-d0dfefe76936.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-07-1920x1080-d458f703bf23.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-08-1920x1080-63073919f374.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-17-1920x1080-4dfed8a31a75.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-ghostrunner2-onemorelevel-g1a-18-1920x1080-56a05ae8720b.jpg"
+        }
+      ],
+      "categories": [
+        "applications",
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T17:00:00.000Z",
+          "endDate": "2027-01-07T23:59:00.000Z",
+          "discountPercentage": 20
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "944b5b5d646d46bc92bc33edfe983d26",
+      "namespace": "ca3a9d16d131478c97fd56c138a6511a",
+      "title": "LISA: The Definitive Edition",
+      "description": "Explore Olathe and unmask its twisted secrets with LISA: The Definitive Edition, including the original narrative-driven RPG LISA: The Painful and its sequel LISA: The Joyful.",
+      "offerType": "BUNDLE",
+      "pageSlug": "lisa-the-definitive-edition",
+      "storeUrl": "https://store.epicgames.com/en-US/p/lisa-the-definitive-edition",
+      "keyImages": [
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/offer/ca3a9d16d131478c97fd56c138a6511a/EGS_LISATheDefinitiveEdition_DingalingProductions_Bundles_S2_1200x1600-4a9b4fc6e06e8aff136c1a3cf18292ae"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/offer/ca3a9d16d131478c97fd56c138a6511a/EGS_LISATheDefinitiveEdition_DingalingProductions_Bundles_S2_1200x1600-4a9b4fc6e06e8aff136c1a3cf18292ae"
+        },
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-s1-2560x1440-5be18c558828.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-00-1920x1080-ca083f9bf328.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-01-1920x1080-a4924ba033c3.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-02-1920x1080-a753f5b8f295.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-03-1920x1080-ab0427b7fae3.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-04-1920x1080-50eb52653117.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-05-1920x1080-bb3a11a15c86.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-06-1920x1080-205547358282.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-07-1920x1080-ad541db959bc.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn2.unrealengine.com/egs-lisathedefinitiveedition-dingalingproductions-bundles-g1a-08-1920x1080-07c0f00261a9.jpg"
+        }
+      ],
+      "categories": [
+        "applications",
+        "bundles",
+        "bundles/games",
+        "freegames",
+        "games"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 55
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "f967cff9761c4198b4e972cfd71e40d7",
+      "namespace": "e236e73a294b462d85715f5ba23a6346",
+      "title": "Monument Valley",
+      "description": "Embark on a journey of forgiveness through impossible environments and illusionary puzzles. Experience this meditative and calming puzzle game by manipulating monuments and creating evolving paths to explore new, surreal, and mysterious worlds.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "monument-valley-1d99d3",
+      "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-1d99d3",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-bp09k.jpg"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-bp09k.jpg"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://e2f4625d-33d9-428f-a50e-d6721fc00136?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2Fe56a7411805046d3b5b7253a6e4e0faa%2Fmonument-valley-video-war5h.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-ao6zf.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1akji.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-715qo.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1t8ws.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-rc6m0.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1bmbs.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-yj45y.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-wiww5.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2027-01-07T16:00:00.000Z",
+          "discountPercentage": 35
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "641526672f1141f68b0c0d2ae293e523",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "description": "Mystery Game 1 - Holiday Sale 2026",
+      "offerType": "OTHERS",
+      "pageSlug": null,
+      "storeUrl": null,
+      "keyImages": [
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-1200x1600_1200x1600-a148525911534c89b68b79a95df09121"
+        },
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+        },
+        {
+          "type": "DieselStoreFrontWide",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25"
+        },
+        {
+          "type": "VaultClosed",
+          "url": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-2a6ef856b44a4833ab7363fe5789f471"
+        }
+      ],
+      "categories": [
+        "applications",
+        "freegames",
+        "freegames/vaulted",
+        "games"
+      ],
+      "currentOffers": [],
+      "upcomingOffers": [
+        {
+          "startDate": "2026-12-10T16:00:00.000Z",
+          "endDate": "2026-12-17T16:00:00.000Z",
+          "discountPercentage": 0
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "namespace": "ca2e8ee2cacc4b69abd275a50422b010",
+      "title": "Strange Antiquities",
+      "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "strange-antiquities-e37660",
+      "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1h02j.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video://7bdd4da5-86b9-455d-bf9d-abb5c21747a2?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2Fd0e3b7c3690c485ca7a435d298262ab2%2Fstrange-antiquities-video-12tuh.png"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1xvxu.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1vcjj.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-rwswq.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-pshzx.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-138so.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1hk12.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1uhmp.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1n4us.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-3sker.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [
+        {
+          "startDate": "2026-12-03T16:00:00.000Z",
+          "endDate": "2026-12-10T16:00:00.000Z",
+          "discountPercentage": 0
+        }
+      ],
+      "upcomingOffers": []
+    },
+    {
+      "region": "US",
+      "regionName": "United States",
+      "id": "af6b823b8698465f9aedc3bddf2e8686",
+      "namespace": "bfb80547289b477193ce3b14d83cd292",
+      "title": "TerraScape",
+      "description": "Build gorgeous kingdoms on floating islands by strategically placing buildings in this cozy, medieval City-Puzzler. Discover secret combinations, take on monthly challenges and explore randomly generated maps in various single- and multiplayer game modes.",
+      "offerType": "BASE_GAME",
+      "pageSlug": "terrascape-2b12b1",
+      "storeUrl": "https://store.epicgames.com/en-US/p/terrascape-2b12b1",
+      "keyImages": [
+        {
+          "type": "OfferImageWide",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png"
+        },
+        {
+          "type": "OfferImageTall",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-x908b.png"
+        },
+        {
+          "type": "Thumbnail",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-x908b.png"
+        },
+        {
+          "type": "heroCarouselVideo",
+          "url": "com.epicgames.video.qs://875ab13f-fda5-4f32-8a1a-2edb930bf292?cover=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2Fa740a2eed807469f88b9dff17e7cd3a3%2Fterrascape-video-edu4h.png"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-ywfxi.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-f0pne.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-1frq7.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-b1gmk.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-jefwt.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-hp00u.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-1lfgq.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-11die.jpg"
+        },
+        {
+          "type": "featuredMedia",
+          "url": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-1kz5c.jpg"
+        }
+      ],
+      "categories": [
+        "freegames",
+        "games",
+        "games/edition",
+        "games/edition/base"
+      ],
+      "currentOffers": [
+        {
+          "startDate": "2026-11-21T16:00:00.000Z",
+          "endDate": "2026-12-21T16:00:00.000Z",
+          "discountPercentage": 70
+        }
+      ],
+      "upcomingOffers": []
+    }
+  ],
+  "signals": [
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "Eternal Threads",
+      "productId": "921e40c4c69f4d728914ca2a4f0aa407",
+      "message": "New promoted catalog entry: Eternal Threads",
+      "storeUrl": "https://store.epicgames.com/en-US/p/eternal-threads-197169",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "Ghostrunner 2",
+      "productId": "be5600439b434624802764f704755cde",
+      "message": "New promoted catalog entry: Ghostrunner 2",
+      "storeUrl": "https://store.epicgames.com/en-US/p/ghostrunner-2",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "LISA: The Definitive Edition",
+      "productId": "944b5b5d646d46bc92bc33edfe983d26",
+      "message": "New promoted catalog entry: LISA: The Definitive Edition",
+      "storeUrl": "https://store.epicgames.com/en-US/p/lisa-the-definitive-edition",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "Castlevania Anniversary Collection",
+      "productId": "8f80897c0b6e4e678fed08da169d44be",
+      "message": "New promoted catalog entry: Castlevania Anniversary Collection",
+      "storeUrl": "https://store.epicgames.com/en-US/p/castlevania-anniversary-collection-a61f94",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "Monument Valley",
+      "productId": "f967cff9761c4198b4e972cfd71e40d7",
+      "message": "New promoted catalog entry: Monument Valley",
+      "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-1d99d3",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "Strange Antiquities",
+      "productId": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "message": "New promoted catalog entry: Strange Antiquities",
+      "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "TerraScape",
+      "productId": "af6b823b8698465f9aedc3bddf2e8686",
+      "message": "New promoted catalog entry: TerraScape",
+      "storeUrl": "https://store.epicgames.com/en-US/p/terrascape-2b12b1",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "IN",
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "productId": "641526672f1141f68b0c0d2ae293e523",
+      "message": "New promoted catalog entry: Mystery Game 1 - Holiday Sale 2026",
+      "storeUrl": null,
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "Eternal Threads",
+      "productId": "921e40c4c69f4d728914ca2a4f0aa407",
+      "message": "New promoted catalog entry: Eternal Threads",
+      "storeUrl": "https://store.epicgames.com/en-US/p/eternal-threads-197169",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "Ghostrunner 2",
+      "productId": "be5600439b434624802764f704755cde",
+      "message": "New promoted catalog entry: Ghostrunner 2",
+      "storeUrl": "https://store.epicgames.com/en-US/p/ghostrunner-2",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "LISA: The Definitive Edition",
+      "productId": "944b5b5d646d46bc92bc33edfe983d26",
+      "message": "New promoted catalog entry: LISA: The Definitive Edition",
+      "storeUrl": "https://store.epicgames.com/en-US/p/lisa-the-definitive-edition",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "Castlevania Anniversary Collection",
+      "productId": "8f80897c0b6e4e678fed08da169d44be",
+      "message": "New promoted catalog entry: Castlevania Anniversary Collection",
+      "storeUrl": "https://store.epicgames.com/en-US/p/castlevania-anniversary-collection-a61f94",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "Monument Valley",
+      "productId": "f967cff9761c4198b4e972cfd71e40d7",
+      "message": "New promoted catalog entry: Monument Valley",
+      "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-1d99d3",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "Strange Antiquities",
+      "productId": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "message": "New promoted catalog entry: Strange Antiquities",
+      "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "TerraScape",
+      "productId": "af6b823b8698465f9aedc3bddf2e8686",
+      "message": "New promoted catalog entry: TerraScape",
+      "storeUrl": "https://store.epicgames.com/en-US/p/terrascape-2b12b1",
+      "at": "2026-12-06T10:28:19Z"
+    },
+    {
+      "type": "new_entry",
+      "severity": "notice",
+      "region": "US",
+      "title": "Mystery Game 1 - Holiday Sale 2026",
+      "productId": "641526672f1141f68b0c0d2ae293e523",
+      "message": "New promoted catalog entry: Mystery Game 1 - Holiday Sale 2026",
+      "storeUrl": null,
+      "at": "2026-12-06T10:28:19Z"
+    }
+  ],
   "errors": [],
-  "note": "Waiting for the first GitHub Actions run. Public data only."
+  "source": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions",
+  "note": "Public catalog monitoring only. This cannot access private or unreleased Epic data."
 }

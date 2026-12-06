@@ -1,1 +1,162 @@
-[]
+[
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "Eternal Threads",
+    "productId": "921e40c4c69f4d728914ca2a4f0aa407",
+    "message": "New promoted catalog entry: Eternal Threads",
+    "storeUrl": "https://store.epicgames.com/en-US/p/eternal-threads-197169",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "Ghostrunner 2",
+    "productId": "be5600439b434624802764f704755cde",
+    "message": "New promoted catalog entry: Ghostrunner 2",
+    "storeUrl": "https://store.epicgames.com/en-US/p/ghostrunner-2",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "LISA: The Definitive Edition",
+    "productId": "944b5b5d646d46bc92bc33edfe983d26",
+    "message": "New promoted catalog entry: LISA: The Definitive Edition",
+    "storeUrl": "https://store.epicgames.com/en-US/p/lisa-the-definitive-edition",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "Castlevania Anniversary Collection",
+    "productId": "8f80897c0b6e4e678fed08da169d44be",
+    "message": "New promoted catalog entry: Castlevania Anniversary Collection",
+    "storeUrl": "https://store.epicgames.com/en-US/p/castlevania-anniversary-collection-a61f94",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "Monument Valley",
+    "productId": "f967cff9761c4198b4e972cfd71e40d7",
+    "message": "New promoted catalog entry: Monument Valley",
+    "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-1d99d3",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "Strange Antiquities",
+    "productId": "72bd05148adb4e2cacb8b2efaa4c0297",
+    "message": "New promoted catalog entry: Strange Antiquities",
+    "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "TerraScape",
+    "productId": "af6b823b8698465f9aedc3bddf2e8686",
+    "message": "New promoted catalog entry: TerraScape",
+    "storeUrl": "https://store.epicgames.com/en-US/p/terrascape-2b12b1",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "IN",
+    "title": "Mystery Game 1 - Holiday Sale 2026",
+    "productId": "641526672f1141f68b0c0d2ae293e523",
+    "message": "New promoted catalog entry: Mystery Game 1 - Holiday Sale 2026",
+    "storeUrl": null,
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "Eternal Threads",
+    "productId": "921e40c4c69f4d728914ca2a4f0aa407",
+    "message": "New promoted catalog entry: Eternal Threads",
+    "storeUrl": "https://store.epicgames.com/en-US/p/eternal-threads-197169",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "Ghostrunner 2",
+    "productId": "be5600439b434624802764f704755cde",
+    "message": "New promoted catalog entry: Ghostrunner 2",
+    "storeUrl": "https://store.epicgames.com/en-US/p/ghostrunner-2",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "LISA: The Definitive Edition",
+    "productId": "944b5b5d646d46bc92bc33edfe983d26",
+    "message": "New promoted catalog entry: LISA: The Definitive Edition",
+    "storeUrl": "https://store.epicgames.com/en-US/p/lisa-the-definitive-edition",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "Castlevania Anniversary Collection",
+    "productId": "8f80897c0b6e4e678fed08da169d44be",
+    "message": "New promoted catalog entry: Castlevania Anniversary Collection",
+    "storeUrl": "https://store.epicgames.com/en-US/p/castlevania-anniversary-collection-a61f94",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "Monument Valley",
+    "productId": "f967cff9761c4198b4e972cfd71e40d7",
+    "message": "New promoted catalog entry: Monument Valley",
+    "storeUrl": "https://store.epicgames.com/en-US/p/monument-valley-1d99d3",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "Strange Antiquities",
+    "productId": "72bd05148adb4e2cacb8b2efaa4c0297",
+    "message": "New promoted catalog entry: Strange Antiquities",
+    "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "TerraScape",
+    "productId": "af6b823b8698465f9aedc3bddf2e8686",
+    "message": "New promoted catalog entry: TerraScape",
+    "storeUrl": "https://store.epicgames.com/en-US/p/terrascape-2b12b1",
+    "at": "2026-12-06T10:28:19Z"
+  },
+  {
+    "type": "new_entry",
+    "severity": "notice",
+    "region": "US",
+    "title": "Mystery Game 1 - Holiday Sale 2026",
+    "productId": "641526672f1141f68b0c0d2ae293e523",
+    "message": "New promoted catalog entry: Mystery Game 1 - Holiday Sale 2026",
+    "storeUrl": null,
+    "at": "2026-12-06T10:28:19Z"
+  }
+]
