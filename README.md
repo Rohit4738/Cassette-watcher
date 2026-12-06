@@ -1,44 +1,45 @@
-# Epic Watch
+# Cassette Watcher
 
-A static GitHub Pages dashboard plus a GitHub Actions monitor for **public** Epic Games Store promotions data.
+A static GitHub Pages dashboard and GitHub Actions monitor for **public** Epic Games Store promotions data.
 
-## What it checks
+## What it monitors
 
-- Public `freeGamesPromotions` feed for India (`IN`) and the United States (`US`)
+- Epic's public `freeGamesPromotions` feed for India (`IN`) and the United States (`US`)
 - Newly appearing promoted catalog entries
 - Changes to public titles, slugs, images, categories and promotion windows
-- Regional differences between the two feeds
+- Differences between regional feeds
 - A timestamped change history
 
-It does **not** access private Epic systems, bypass authentication, or guarantee that a mystery game's identity will be published early. It can only detect changes after they become visible in the public feed.
+It does **not** access private Epic systems, bypass authentication, or guarantee an early reveal. It can only detect identifying information after Epic makes it available in the public feed.
 
-## Setup
+## Repository setup
 
-1. Create a new **public** GitHub repository named `epic-watch`.
-2. Upload the contents of this project to the repository's root. Keep the `.github` folder.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/docs`, then save.
-6. Open **Actions → Monitor Epic Games promotions** and run it once with **Run workflow**.
-7. After the first successful run, open the Pages URL shown in **Settings → Pages**.
+This project is intended for the repository `Rohit4738/Cassette-watcher`.
 
-The site is served from `docs/`. The workflow updates `docs/data/` when meaningful data changes. It also stores a small comparison state in `.cache/`.
+1. Keep the project files and folders at the repository root, including the hidden `.github` folder.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch `main` and folder `/docs`, then save.
+5. Open **Actions → Monitor Epic Games promotions** and run it once using **Run workflow**.
+6. Once Pages finishes deploying, open the published URL shown in **Settings → Pages**.
+
+The website is served from `docs/`. The workflow updates `docs/data/` when meaningful public catalog data changes. A small comparison baseline is stored in `.cache/`.
 
 ## Monitoring frequency
 
-The workflow is scheduled every five minutes. GitHub supports a five-minute minimum for scheduled workflows, but scheduled jobs can be delayed, especially during busy periods. It is not a guaranteed real-time alert service.
+The workflow is scheduled every five minutes. GitHub Actions scheduled runs can be delayed during busy periods, so this is not guaranteed real-time monitoring.
 
 ## Optional Discord alerts
 
-This starter does not send messages anywhere. If you later want Discord notifications, add a webhook secret and a separate notification step. Never put a webhook URL directly in source code.
+Discord notifications are not enabled in this version. They can be added later using a GitHub Actions repository secret. Never commit a Discord webhook URL into the repository.
 
 ## Data source
 
 `https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions`
 
-This is a community-used, publicly accessible endpoint, not a documented stability guarantee from Epic. The response schema may change, so the parser is defensive and may need maintenance.
+This is a publicly accessible Epic promotions endpoint used by community projects, not a documented stability guarantee. Epic may change its response format, so the parser may need maintenance.
 
-## Local test
+## Run locally
 
 Requires Python 3.10+:
 
@@ -46,4 +47,4 @@ Requires Python 3.10+:
 python scripts/monitor.py
 ```
 
-The script writes monitoring data to `docs/data/`.
+The script writes its results to `docs/data/`.
