@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0d12">
+  <meta name="description" content="Community-built monitor for public Epic Games Store giveaway catalog changes.">
+  <title>Cassette Watcher · Epic Giveaway Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="mark">C</span> CASSETTE<span>WATCHER</span></a>
+    <div class="top-right"><i></i> PUBLIC FEED MONITOR <button id="refresh">↻ Refresh</button></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div><p class="eyebrow">EPIC GAMES · GIVEAWAY INTELLIGENCE</p>
+        <h1>Catch the change.<br><em>Before the reveal.</em></h1>
+        <p class="intro">Monitoring Epic's public promotions data for new catalog entries, product changes, promotion windows and regional differences.</p>
+      </div>
+      <div class="status"><b id="state">Waiting for data</b><small id="checked">No scan recorded yet</small></div>
+    </section>
+    <section class="stats">
+      <article><label>CATALOG ENTRIES</label><strong id="entries">—</strong><small>Promoted entries detected</small></article>
+      <article><label>LATEST SIGNALS</label><strong id="signals-count">—</strong><small>Changes in latest scan</small></article>
+      <article><label>REGIONS</label><strong>IN + US</strong><small>India and United States</small></article>
+      <article><label>CHECK INTERVAL</label><strong>5 MIN</strong><small>Scheduled; may be delayed</small></article>
+    </section>
+    <section class="section"><div class="heading"><div><p class="eyebrow">CHANGE DETECTION</p><h2>Latest signals</h2></div><small>New and changed public data</small></div>
+      <div id="signal-list" class="signal-list"><div class="empty">Waiting for the first GitHub Actions run.</div></div>
+    </section>
+    <section class="section"><div class="heading"><div><p class="eyebrow">PROMOTIONS FEED</p><h2>Tracked entries</h2></div><small>India and US catalog results</small></div>
+      <div class="table-wrap"><table><thead><tr><th>GAME / ENTRY</th><th>REGION</th><th>TYPE</th><th>UPCOMING</th><th>STORE</th></tr></thead><tbody id="record-list"><tr><td colspan="5" class="empty">No data published yet.</td></tr></tbody></table></div>
+    </section>
+    <footer><b>What this can and cannot do</b><p>This checks a publicly accessible Epic promotions feed. It can detect a reveal after identifying information becomes public. It cannot access private backend data or guarantee an early leak.</p>
+      <p>Source: <a href="https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&amp;country=IN&amp;allowCountries=IN" target="_blank" rel="noreferrer">Epic public promotions feed</a> · <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">GitHub Actions</a></p><small id="error"></small>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
