@@ -11,32 +11,45 @@
 <body>
   <header class="topbar">
     <a class="brand" href="./"><span class="mark">C</span> CASSETTE<span>WATCHER</span></a>
-    <div class="top-right"><i></i> PUBLIC FEED MONITOR <button id="refresh">↻ Refresh</button></div>
+    <div class="top-right"><i></i> EVENING FEED MONITOR <button id="refresh">↻ Refresh</button></div>
   </header>
   <main class="wrap">
     <section class="hero">
       <div><p class="eyebrow">EPIC GAMES · GIVEAWAY INTELLIGENCE</p>
         <h1>Catch the change.<br><em>Before the reveal.</em></h1>
-        <p class="intro">Scans Epic's public promotions feed every day at 7:30 PM India time. Entries show when Cassette Watcher first detected them.</p>
+        <p class="intro">Watching Epic's public promotions feed every five minutes from 7:30 PM to 10:00 PM India time. Public catalog clues only, not private leaks.</p>
       </div>
-      <div class="status"><b id="state">Waiting for data</b><small id="checked">No scan recorded yet</small><small id="next-window">Waiting for the next promotion date.</small></div>
+      <div class="status"><b id="state">Waiting for data</b><small id="checked">No scan recorded yet</small><small id="next-window">Next scan window: 7:30 PM–10:00 PM IST</small></div>
     </section>
     <section class="stats">
       <article><label>CATALOG ENTRIES</label><strong id="entries">—</strong><small>Promoted entries detected</small></article>
       <article><label>LATEST SIGNALS</label><strong id="signals-count">—</strong><small>Changes in latest scan</small></article>
       <article><label>REGIONS</label><strong>IN + US</strong><small>India and United States</small></article>
-      <article><label>DAILY SCAN</label><strong>7:30 PM</strong><small>Every day · India Standard Time</small></article>
+      <article><label>SCAN WINDOW</label><strong>5 MIN</strong><small>7:30 PM–10:00 PM IST daily</small></article>
     </section>
     <section class="section"><div class="heading"><div><p class="eyebrow">CHANGE DETECTION</p><h2>Latest signals</h2></div><small>New and changed public data</small></div>
-      <div id="signal-list" class="signal-list"><div class="empty">Waiting for the first GitHub Actions run.</div></div>
+      <div id="signal-list" class="signal-list"><div class="empty">Waiting for the first monitoring run.</div></div>
     </section>
-    <section class="section"><div class="heading"><div><p class="eyebrow">PROMOTIONS FEED</p><h2>Tracked entries</h2></div><small>India and US catalog results</small></div>
-      <div class="table-wrap"><table><thead><tr><th>GAME / ENTRY</th><th>REGION</th><th>FIRST DETECTED</th><th>TYPE</th><th>UPCOMING</th><th>STORE</th></tr></thead><tbody id="record-list"><tr><td colspan="5" class="empty">No data published yet.</td></tr></tbody></table></div>
+    <section class="section"><div class="heading"><div><p class="eyebrow">MONITORING NOTES</p><h2>What the feed reveals</h2></div><small>Public metadata, not private backend access</small></div>
+      <div class="info-grid">
+        <article><b>Epic timestamps</b><p>Creation and last-modified dates appear only when Epic includes them in its public catalog response. Missing dates are shown as unavailable.</p></article>
+        <article><b>First detected</b><p>This is when Cassette Watcher first saw an entry. It is not the time Epic created it.</p></article>
+        <article><b>Prediction signal</b><p>Upcoming 100% offers and mystery placeholders can be clues. A clue is not confirmation of the next mystery giveaway.</p></article>
+      </div>
     </section>
-    <footer><b>What this can and cannot do</b><p>GitHub Actions schedules one scan every day at 7:30 PM India Standard Time (14:00 UTC). Scheduled runs may be delayed by GitHub. First detected is when Cassette Watcher first observed an entry, not Epic's internal creation time. This cannot access private backend data or guarantee an early leak.</p>
+    <section class="section tracker-section"><div class="heading"><div><p class="eyebrow">PROMOTIONS FEED</p><h2>Tracked entries</h2></div><small>Epic metadata and watcher detection, shown separately</small></div>
+      <div class="table-wrap"><table><thead><tr><th>GAME / ENTRY</th><th>REGION</th><th>EPIC ADDED</th><th>EPIC UPDATED</th><th>FIRST DETECTED</th><th>STORE</th></tr></thead><tbody id="record-list"><tr><td colspan="6" class="empty">No data published yet.</td></tr></tbody></table></div>
+    </section>
+    <footer><b>Monitoring schedule & limitations</b><p>GitHub Actions is scheduled every five minutes from 7:30 PM through 10:00 PM IST daily. GitHub may delay scheduled runs during busy periods. Manual runs are also available. Epic may omit creation and modification timestamps from public responses, in which case the dashboard cannot display them.</p>
       <p>Source: <a href="https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&amp;country=IN&amp;allowCountries=IN" target="_blank" rel="noreferrer">Epic public promotions feed</a> · <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">GitHub Actions</a></p><small id="error"></small>
     </footer>
   </main>
+  <aside id="prediction-toast" class="prediction-toast" hidden aria-live="polite">
+    <div class="toast-top"><span class="eyebrow">POTENTIAL FREE GAME</span><button id="dismiss-toast" aria-label="Dismiss notification">×</button></div>
+    <b id="prediction-title">Waiting for public clues…</b>
+    <p id="prediction-reason">Cassette Watcher will show its best public-feed clue here.</p>
+    <div class="toast-bottom"><span id="prediction-confidence">UNCONFIRMED</span><a id="prediction-link" href="#" target="_blank" rel="noreferrer" hidden>View Epic ↗</a></div>
+  </aside>
   <script src="app.js"></script>
 </body>
 </html>
