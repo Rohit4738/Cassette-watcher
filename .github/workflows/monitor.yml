@@ -1,10 +1,9 @@
 name: Monitor Epic Games promotions
 
 on:
-  push:
-    branches: [main]
   schedule:
-    - cron: "*/15 * * * *"
+    # 19:30 India Standard Time (UTC+05:30) = 14:00 UTC
+    - cron: "0 14 * * *"
   workflow_dispatch:
 
 permissions:
