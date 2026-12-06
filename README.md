@@ -27,9 +27,11 @@ The website is served from `docs/`. The workflow updates `docs/data/` when meani
 
 ## Monitoring frequency
 
-The workflow scheduler wakes every 15 minutes. The Python monitor uses the next known free-game promotion boundary in the cached Epic feed and skips Epic network requests until two hours before that boundary. GitHub Actions scheduled runs can be delayed, so this is not guaranteed real-time monitoring. Manual runs and code pushes perform an immediate scan.
+GitHub Actions is scheduled every five minutes from **7:30 PM through 10:00 PM India Standard Time**, every day. The cron schedule uses UTC (14:00–16:30 UTC). GitHub may delay scheduled runs during busy periods, so exact start times are not guaranteed. Manual workflow runs are also available.
 
-Each catalog entry includes `firstDetectedAt`, the time Cassette Watcher first observed it. Epic's public feed does not expose a reliable internal product-creation timestamp, so this must not be interpreted as the time Epic created the entry.
+The dashboard displays Epic's public catalog creation and last-modified timestamps only when those fields are present in the feed. `firstDetectedAt` is the time Cassette Watcher first observed an entry; it is not Epic's internal creation time.
+
+The bottom notification highlights a public upcoming 100% offer when one is exposed, or a mystery placeholder when Epic has not exposed the title. These are clues, not confirmation of a future mystery giveaway.
 
 ## Optional Discord alerts
 
