@@ -30,11 +30,7 @@ async function load() {
     $("entries").textContent = latest.records?.length ?? 0;
     $("signals-count").textContent = latest.signals?.length ?? 0;
     renderSignals(latest.signals || []); renderRecords(latest.records || []);
-    if (status.nextPromotionAt) {
-      $("next-window").textContent = "Next monitoring window: " + date(status.windowStartsAt) + " · Promotion: " + date(status.nextPromotionAt);
-    } else {
-      $("next-window").textContent = "Next monitoring window will appear when Epic publishes a promotion date.";
-    }
+    $("next-window").textContent = status.nextScanAt ? "Next daily scan: " + date(status.nextScanAt) + " (IST)" : "Daily scan scheduled for 7:30 PM IST.";
     if (status.errors?.length) $("error").textContent = status.errors.join(" · ");
   } catch(e) { $("state").textContent = "Waiting for first run"; $("error").textContent = e.message; }
 }
