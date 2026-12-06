@@ -52,7 +52,13 @@ async function load() {
     $("signals-count").textContent = latest.signals?.length ?? 0;
     renderSignals(latest.signals || []); renderRecords(latest.records || []);
     $("next-window").textContent = "Daily scan window: 7:30 PM–10:00 PM IST · Every 5 minutes";
-    renderPrediction(latest.suspectedFreeGame || null);
+    const mysteryFallback = (latest.records || []).find(x => /mystery|secret game/i.test(x.title || ""));
+    const candidate = latest.suspectedFreeGame || (mysteryFallback ? {
+      title: mysteryFallback.title, storeUrl: mysteryFallback.storeUrl,
+      confidence: "Placeholder only",
+      reason: "Epic has exposed a mystery-game placeholder, but the actual game's identity is not public yet."
+    } : null);
+    renderPrediction(candidate);
     if (status.errors?.length) $("error").textContent = status.errors.join(" · ");
   } catch(e) { $("state").textContent = "Waiting for first run"; $("error").textContent = e.message; }
 }
