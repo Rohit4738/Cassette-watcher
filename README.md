@@ -50,4 +50,10 @@ python scripts/monitor.py
 ```
 
 The script writes its results to `docs/data/`.
-\n\n## Scan schedule\n\nGitHub Actions runs one scheduled scan every day at 7:30 PM India Standard Time (19:30 IST / 14:00 UTC). GitHub may delay scheduled runs during busy periods. Manual runs are also available.\n\nEach catalog entry's `firstDetectedAt` value is when Cassette Watcher first observed it, not Epic's internal product-creation time.
+
+
+## Scan schedule
+
+GitHub Actions runs one scheduled scan every day at 7:30 PM India Standard Time (19:30 IST / 14:00 UTC). GitHub may delay scheduled runs during busy periods. Manual runs are also available.
+
+Each catalog entry's `firstDetectedAt` value is when Cassette Watcher first observed it, not Epic's internal product-creation time.
