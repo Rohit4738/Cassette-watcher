@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scan Epic's public free-games promotions feed once daily."""
+"""Scan Epic's public free-games promotions feed during the daily evening window."""
 import hashlib
 import json
 import os
@@ -118,6 +118,8 @@ def get_region(code, label):
             "regionName": label,
             "id": item.get("id"),
             "namespace": item.get("namespace"),
+            "epicCreatedAt": item.get("creationDate"),
+            "epicUpdatedAt": item.get("lastModifiedDate"),
             "title": title,
             "description": item.get("description"),
             "offerType": item.get("offerType"),
@@ -133,7 +135,7 @@ def get_region(code, label):
 
 def fingerprint(record):
     keys = ("title", "description", "offerType", "pageSlug", "keyImages",
-            "categories", "currentOffers", "upcomingOffers")
+            "categories", "currentOffers", "upcomingOffers", "epicCreatedAt", "epicUpdatedAt")
     raw = json.dumps({k: record.get(k) for k in keys}, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
 
@@ -216,13 +218,37 @@ def main():
         history = (signals + history)[:MAX_HISTORY]
         history_path.write_text(json.dumps(history, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
+    # Candidate hints are derived only from public upcoming 100% offers or mystery placeholders.
+    candidates = []
+    for rec in records:
+        title_lower = (rec.get("title") or "").lower()
+        mystery = any(word in title_lower for word in ("mystery game", "secret game", "mystery"))
+        free_upcoming = [offer for offer in (rec.get("upcomingOffers") or []) if offer.get("discountPercentage") == 100]
+        if free_upcoming and not mystery:
+            first_offer = min(free_upcoming, key=lambda x: x.get("startDate") or "9999")
+            candidates.append({
+                "title": rec["title"], "region": rec["region"], "storeUrl": rec.get("storeUrl"),
+                "startDate": first_offer.get("startDate"), "confidence": "Strong public signal",
+                "reason": "Epic's public feed lists an upcoming 100% discount. This does not guarantee it is a weekly mystery giveaway.",
+            })
+    candidates.sort(key=lambda x: x.get("startDate") or "9999")
+    mystery_entries = [rec for rec in records if any(word in (rec.get("title") or "").lower() for word in ("mystery game", "secret game", "mystery"))]
+    suspected = candidates[0] if candidates else ({
+        "title": mystery_entries[0]["title"], "region": mystery_entries[0]["region"],
+        "storeUrl": mystery_entries[0].get("storeUrl"),
+        "startDate": (mystery_entries[0].get("upcomingOffers") or [{}])[0].get("startDate"),
+        "confidence": "Placeholder only",
+        "reason": "Epic has exposed a mystery-game placeholder, but not the game's identity.",
+    } if mystery_entries else None)
+
     latest = {
         "scannedAt": scanned,
         "records": sorted(records, key=lambda r: (r["region"], r["title"].lower())),
         "signals": signals,
+        "suspectedFreeGame": suspected,
         "errors": errors,
         "source": BASE,
-        "note": "First detected means first observed by Cassette Watcher, not Epic's internal creation timestamp. Public catalog monitoring only.",
+        "note": "Epic timestamps are shown only when present in public catalog metadata. First detected is Cassette Watcher's observation time.",
     }
     comparable = lambda obj: {k: obj.get(k) for k in ("records", "signals", "errors")}
     if comparable(latest) != comparable(previous_latest) or not latest_path.exists():
@@ -235,20 +261,25 @@ def main():
             "updatedAt": scanned,
         }, indent=2) + "\n", encoding="utf-8")
 
-    next_change = next_free_promo_change(records, scanned_dt)
     ist = timezone(timedelta(hours=5, minutes=30))
     local_now = scanned_dt.astimezone(ist)
-    next_scan_local = local_now.replace(hour=19, minute=30, second=0, microsecond=0)
-    if next_scan_local <= local_now:
-        next_scan_local += timedelta(days=1)
+    window_start = local_now.replace(hour=19, minute=30, second=0, microsecond=0)
+    window_end = local_now.replace(hour=22, minute=0, second=0, microsecond=0)
+    next_scan_local = local_now.replace(second=0, microsecond=0)
+    next_scan_local = next_scan_local.replace(minute=(next_scan_local.minute // 5) * 5) + timedelta(minutes=5)
+    if local_now < window_start or local_now >= window_end:
+        next_scan_local = window_start if local_now < window_start else window_start + timedelta(days=1)
+    elif next_scan_local > window_end:
+        next_scan_local = window_start + timedelta(days=1)
     status = {
         "lastCheckedAt": scanned,
         "regionsChecked": [code for code, _ in REGIONS if not any(e.startswith(code + ":") for e in errors)],
         "errors": errors,
-        "monitorInterval": "Daily at 7:30 PM IST",
-        "monitoringState": "Daily scan complete",
+        "monitorInterval": "Every 5 minutes, daily from 7:30 PM to 10:00 PM IST",
+        "monitoringState": "Evening monitoring window",
+        "windowStart": "19:30 IST",
+        "windowEnd": "22:00 IST",
         "nextScanAt": iso(next_scan_local),
-        "nextPromotionAt": iso(next_change) if next_change else None,
     }
     old_status = read(status_path, {})
     if status != old_status or not status_path.exists():
