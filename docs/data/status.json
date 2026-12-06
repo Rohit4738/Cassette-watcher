@@ -1,6 +1,13 @@
 {
-  "lastCheckedAt": null,
-  "regionsChecked": [],
+  "lastCheckedAt": "2026-12-06T10:32:31Z",
+  "regionsChecked": [
+    "IN",
+    "US"
+  ],
   "errors": [],
-  "monitorInterval": "5 minutes; scheduled runs may be delayed"
+  "monitorInterval": "15 minutes; Epic feed requests only inside the 2-hour pre-promotion window",
+  "monitoringState": "Monitoring window active",
+  "nextPromotionAt": "2026-12-10T16:00:00Z",
+  "windowStartsAt": "2026-12-10T14:00:00Z",
+  "nextCheckAt": "2026-12-10T14:00:00Z"
 }
