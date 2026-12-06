@@ -1,11 +1,16 @@
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const date = value => value ? new Date(value).toLocaleString() : "—";
+const fmt = (value, zone) => {
+  if (!value) return "Not provided by Epic";
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return "Not provided by Epic";
+  return d.toLocaleString("en-IN", zone ? {timeZone:zone,dateStyle:"medium",timeStyle:"short"} : {dateStyle:"medium",timeStyle:"short"});
+};
 
 function renderSignals(items) {
   const target = $("signal-list");
   if (!items?.length) { target.innerHTML = '<div class="empty">No new public catalog changes in the latest recorded scan.</div>'; return; }
-  target.innerHTML = items.slice(0,20).map(x => '<article class="signal"><span class="dot"></span><div><strong>' + esc(x.message) + '</strong><p>' + esc(x.region) + ' · ' + esc(x.type) + (x.productId ? ' · ID ' + esc(x.productId) : '') + '</p></div><time>' + esc(date(x.at)) + '</time></article>').join("");
+  target.innerHTML = items.slice(0,20).map(x => '<article class="signal"><span class="dot"></span><div><strong>' + esc(x.message) + '</strong><p>' + esc(x.region) + ' · ' + esc(x.type) + (x.productId ? ' · ID ' + esc(x.productId) : '') + '</p></div><time>' + esc(fmt(x.at,"Asia/Kolkata")) + ' IST</time></article>').join("");
 }
 function renderRecords(items) {
   const target = $("record-list");
@@ -13,8 +18,24 @@ function renderRecords(items) {
   target.innerHTML = items.map(x => {
     const detected = x.firstDetectedAt;
     const recent = detected && (Date.now() - new Date(detected).getTime()) < 24 * 60 * 60 * 1000;
-    return '<tr class="' + (recent ? "recent-entry" : "") + '"><td>' + esc(x.title) + (recent ? '<span class="new-tag">NEW</span>' : '') + '</td><td><span class="pill">' + esc(x.region) + '</span></td><td><span class="first-seen">' + esc(date(detected)) + '</span></td><td>' + esc(x.offerType || "Unknown") + '</td><td>' + (x.upcomingOffers || []).length + '</td><td>' + (x.storeUrl ? '<a class="store" href="' + esc(x.storeUrl) + '" target="_blank" rel="noreferrer">Open ↗</a>' : "—") + '</td></tr>';
+    return '<tr class="' + (recent ? "recent-entry" : "") + '"><td>' + esc(x.title) + (recent ? '<span class="new-tag">NEW</span>' : '') + '</td><td><span class="pill">' + esc(x.region) + '</span></td><td><span class="epic-time">' + esc(fmt(x.epicCreatedAt,"Asia/Kolkata")) + '</span></td><td><span class="epic-time">' + esc(fmt(x.epicUpdatedAt,"Asia/Kolkata")) + '</span></td><td><span class="first-seen">' + esc(fmt(detected,"Asia/Kolkata")) + ' IST</span></td><td>' + (x.storeUrl ? '<a class="store" href="' + esc(x.storeUrl) + '" target="_blank" rel="noreferrer">Open ↗</a>' : "—") + '</td></tr>';
   }).join("");
+}
+function renderPrediction(candidate) {
+  const toast = $("prediction-toast");
+  if (!candidate) {
+    $("prediction-title").textContent = "No identifiable candidate yet";
+    $("prediction-reason").textContent = "No upcoming 100% offer or mystery placeholder is currently visible in the public feed.";
+    $("prediction-confidence").textContent = "NO PUBLIC SIGNAL";
+    $("prediction-link").hidden = true;
+  } else {
+    $("prediction-title").textContent = candidate.title || "Mystery giveaway placeholder";
+    $("prediction-reason").textContent = candidate.reason || "A public catalog clue was detected. This is not confirmation.";
+    $("prediction-confidence").textContent = (candidate.confidence || "Unconfirmed").toUpperCase();
+    const link = $("prediction-link");
+    if (candidate.storeUrl) { link.href = candidate.storeUrl; link.hidden = false; } else link.hidden = true;
+  }
+  toast.hidden = false;
 }
 async function load() {
   $("error").textContent = "";
@@ -26,12 +47,16 @@ async function load() {
     if (!a.ok) throw new Error("Waiting for the first monitoring run.");
     const latest = await a.json(), status = b?.ok ? await b.json() : {};
     $("state").textContent = status.errors?.length ? "Feed warning" : (status.monitoringState || "Monitoring active");
-    $("checked").textContent = "Last actual feed check: " + date(status.lastCheckedAt || latest.scannedAt);
+    $("checked").textContent = "Last actual feed check: " + fmt(status.lastCheckedAt || latest.scannedAt,"Asia/Kolkata") + " IST";
     $("entries").textContent = latest.records?.length ?? 0;
     $("signals-count").textContent = latest.signals?.length ?? 0;
     renderSignals(latest.signals || []); renderRecords(latest.records || []);
-    $("next-window").textContent = status.nextScanAt ? "Next daily scan: " + date(status.nextScanAt) + " (IST)" : "Daily scan scheduled for 7:30 PM IST.";
+    $("next-window").textContent = "Daily scan window: 7:30 PM–10:00 PM IST · Every 5 minutes";
+    renderPrediction(latest.suspectedFreeGame || null);
     if (status.errors?.length) $("error").textContent = status.errors.join(" · ");
   } catch(e) { $("state").textContent = "Waiting for first run"; $("error").textContent = e.message; }
 }
-$("refresh").addEventListener("click",load); load();
+$("refresh").addEventListener("click",load);
+$("dismiss-toast").addEventListener("click",()=>$("prediction-toast").hidden=true);
+load();
+setInterval(load,60000);
