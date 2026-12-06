@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monitor Epic's public free-games promotions feed during the pre-reveal window."""
+"""Scan Epic's public free-games promotions feed once daily."""
 import hashlib
 import json
 import os
@@ -15,7 +15,6 @@ DATA = ROOT / "docs/data"
 BASE = "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions"
 REGIONS = (("IN", "India"), ("US", "United States"))
 MAX_HISTORY = 250
-WINDOW_HOURS = 2
 
 
 def now_dt():
@@ -153,28 +152,6 @@ def main():
     old_fps = old_state.get("fingerprints", {})
     first_seen = old_state.get("firstSeenAt", {})
 
-    # Scheduled jobs wake every 15 minutes, but make no Epic requests until
-    # two hours before the next known free-game promotion boundary.
-    next_change = next_free_promo_change(previous_latest.get("records", []), scanned_dt)
-    window_start = next_change - timedelta(hours=WINDOW_HOURS) if next_change else None
-    event_name = os.environ.get("GITHUB_EVENT_NAME", "")
-    if event_name == "schedule" and window_start and scanned_dt < window_start:
-        old_status = read(status_path, {})
-        status = {
-            "lastCheckedAt": old_status.get("lastCheckedAt"),
-            "regionsChecked": old_status.get("regionsChecked", []),
-            "errors": old_status.get("errors", []),
-            "monitorInterval": "15 minutes; Epic feed requests only inside the 2-hour pre-promotion window",
-            "monitoringState": "Waiting for the 2-hour window",
-            "nextPromotionAt": iso(next_change),
-            "windowStartsAt": iso(window_start),
-            "nextCheckAt": iso(window_start),
-        }
-        if status != old_status:
-            status_path.write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
-        print(f"Outside monitoring window. Next promotion: {iso(next_change)}; checks begin: {iso(window_start)}")
-        return 0
-
     records, errors = [], []
     for code, label in REGIONS:
         try:
@@ -259,16 +236,19 @@ def main():
         }, indent=2) + "\n", encoding="utf-8")
 
     next_change = next_free_promo_change(records, scanned_dt)
-    window_start = next_change - timedelta(hours=WINDOW_HOURS) if next_change else None
+    ist = timezone(timedelta(hours=5, minutes=30))
+    local_now = scanned_dt.astimezone(ist)
+    next_scan_local = local_now.replace(hour=19, minute=30, second=0, microsecond=0)
+    if next_scan_local <= local_now:
+        next_scan_local += timedelta(days=1)
     status = {
         "lastCheckedAt": scanned,
         "regionsChecked": [code for code, _ in REGIONS if not any(e.startswith(code + ":") for e in errors)],
         "errors": errors,
-        "monitorInterval": "15 minutes; Epic feed requests only inside the 2-hour pre-promotion window",
-        "monitoringState": "Waiting for the 2-hour window" if window_start and scanned_dt < window_start else "Monitoring window active",
+        "monitorInterval": "Daily at 7:30 PM IST",
+        "monitoringState": "Daily scan complete",
+        "nextScanAt": iso(next_scan_local),
         "nextPromotionAt": iso(next_change) if next_change else None,
-        "windowStartsAt": iso(window_start) if window_start else None,
-        "nextCheckAt": iso(window_start) if window_start and scanned_dt < window_start else None,
     }
     old_status = read(status_path, {})
     if status != old_status or not status_path.exists():
