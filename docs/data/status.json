@@ -5,9 +5,8 @@
     "US"
   ],
   "errors": [],
-  "monitorInterval": "15 minutes; Epic feed requests only inside the 2-hour pre-promotion window",
-  "monitoringState": "Waiting for the 2-hour window",
-  "nextPromotionAt": "2026-12-10T16:00:00Z",
-  "windowStartsAt": "2026-12-10T14:00:00Z",
-  "nextCheckAt": "2026-12-10T14:00:00Z"
-}
+  "monitorInterval": "Daily at 7:30 PM IST",
+  "monitoringState": "Daily scan scheduled",
+  "nextScanAt": null,
+  "nextPromotionAt": "2026-12-10T16:00:00Z"
+}\n
