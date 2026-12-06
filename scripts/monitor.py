@@ -265,7 +265,7 @@ def main():
         "regionsChecked": [code for code, _ in REGIONS if not any(e.startswith(code + ":") for e in errors)],
         "errors": errors,
         "monitorInterval": "15 minutes; Epic feed requests only inside the 2-hour pre-promotion window",
-        "monitoringState": "Monitoring window active",
+        "monitoringState": "Waiting for the 2-hour window" if window_start and scanned_dt < window_start else "Monitoring window active",
         "nextPromotionAt": iso(next_change) if next_change else None,
         "windowStartsAt": iso(window_start) if window_start else None,
         "nextCheckAt": iso(window_start) if window_start and scanned_dt < window_start else None,
