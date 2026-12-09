@@ -2,10 +2,8 @@ name: Monitor Epic Games promotions
 
 on:
   schedule:
-    # 7:30 PM to 10:00 PM India Standard Time, every 5 minutes.
-    # IST is UTC+05:30: 14:00-16:30 UTC.
-    - cron: "*/5 14,15 * * *"
-    - cron: "0,5,10,15,20,25,30 16 * * *"
+    # Continuous monitoring: every five minutes, 24 hours a day.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
