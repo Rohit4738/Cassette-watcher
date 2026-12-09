@@ -27,7 +27,7 @@ The website is served from `docs/`. The workflow updates `docs/data/` when meani
 
 ## Monitoring frequency
 
-GitHub Actions is scheduled every five minutes from **7:30 PM through 10:00 PM India Standard Time**, every day. The cron schedule uses UTC (14:00–16:30 UTC). GitHub may delay scheduled runs during busy periods, so exact start times are not guaranteed. Manual workflow runs are also available.
+GitHub Actions is scheduled **every five minutes, 24 hours a day, every day** using the UTC cron expression `*/5 * * * *`. GitHub may delay scheduled runs during busy periods, so exact start times are not guaranteed. Manual workflow runs are also available.
 
 The dashboard displays Epic's public catalog creation and last-modified timestamps only when those fields are present in the feed. `firstDetectedAt` is the time Cassette Watcher first observed an entry; it is not Epic's internal creation time.
 
