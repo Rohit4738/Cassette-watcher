@@ -51,7 +51,7 @@ async function load() {
     $("entries").textContent = latest.records?.length ?? 0;
     $("signals-count").textContent = latest.signals?.length ?? 0;
     renderSignals(latest.signals || []); renderRecords(latest.records || []);
-    $("next-window").textContent = "Daily scan window: 7:30 PM–10:00 PM IST · Every 5 minutes";
+    $("next-window").textContent = "Continuous monitoring: 24 hours a day · Every 5 minutes";
     const mysteryFallback = (latest.records || []).find(x => /mystery|secret game/i.test(x.title || ""));
     const candidate = latest.suspectedFreeGame || (mysteryFallback ? {
       title: mysteryFallback.title, storeUrl: mysteryFallback.storeUrl,
