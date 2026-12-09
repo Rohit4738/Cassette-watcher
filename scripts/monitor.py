@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scan Epic's public free-games promotions feed during the daily evening window."""
+"""Scan Epic's public free-games promotions feed continuously."""
 import hashlib
 import json
 import os
@@ -263,22 +263,14 @@ def main():
 
     ist = timezone(timedelta(hours=5, minutes=30))
     local_now = scanned_dt.astimezone(ist)
-    window_start = local_now.replace(hour=19, minute=30, second=0, microsecond=0)
-    window_end = local_now.replace(hour=22, minute=0, second=0, microsecond=0)
     next_scan_local = local_now.replace(second=0, microsecond=0)
     next_scan_local = next_scan_local.replace(minute=(next_scan_local.minute // 5) * 5) + timedelta(minutes=5)
-    if local_now < window_start or local_now >= window_end:
-        next_scan_local = window_start if local_now < window_start else window_start + timedelta(days=1)
-    elif next_scan_local > window_end:
-        next_scan_local = window_start + timedelta(days=1)
     status = {
         "lastCheckedAt": scanned,
         "regionsChecked": [code for code, _ in REGIONS if not any(e.startswith(code + ":") for e in errors)],
         "errors": errors,
-        "monitorInterval": "Every 5 minutes, daily from 7:30 PM to 10:00 PM IST",
-        "monitoringState": "Evening monitoring window",
-        "windowStart": "19:30 IST",
-        "windowEnd": "22:00 IST",
+        "monitorInterval": "Every 5 minutes, 24 hours a day",
+        "monitoringState": "Continuous monitoring",
         "nextScanAt": iso(next_scan_local),
     }
     old_status = read(status_path, {})
