@@ -186,3 +186,145 @@ footer{margin-top:42px;padding:20px;background:#11131a;border:1px solid var(--li
   .community-card-body{padding:5px}
   .overview-strip span{font-size:6px}
 }
+
+
+/* Christmas 2026: warm lights, evergreen and cranberry */
+:root{
+  --bg:#090f0d;--panel:#121d19;--line:#294237;--text:#f7f3e9;
+  --muted:#a7b5aa;--purple:#e7bd72;--cyan:#8ed8b0;--green:#8be0a6;
+  --cranberry:#d87578;--gold:#f1cc83;
+}
+body.dashboard-page{
+  background:
+    radial-gradient(ellipse at 8% 0%,#b63c4b20,transparent 32%),
+    radial-gradient(ellipse at 92% 8%,#d5a64a1b,transparent 34%),
+    radial-gradient(ellipse at 50% 100%,#1b68452a,transparent 48%),var(--bg);
+}
+.topbar{
+  background:#09110fee;border-bottom-color:#355345;
+  box-shadow:0 5px 24px #0004;
+}
+.mark{background:linear-gradient(145deg,#c64e5d,#8f2739);box-shadow:0 0 20px #c64e5d35}
+.holiday-note{
+  color:var(--gold);font:9px 'DM Mono';letter-spacing:.13em;
+  text-shadow:0 0 16px #e7bd7255;white-space:nowrap;
+}
+.top-right i{background:var(--green);box-shadow:0 0 14px var(--green)}
+button{
+  border-color:#42614e;background:linear-gradient(135deg,#1a3026,#14231d);
+  border-radius:999px;transition:transform .2s,border-color .2s;
+}
+button:active{transform:scale(.96)}
+.dashboard-wrap{padding-top:20px}
+.dashboard-heading h1 em{color:var(--gold)}
+.dashboard-heading .eyebrow{color:#e7bd72}
+.compact-status{
+  background:linear-gradient(145deg,#1a2b22,#121a18);
+  border-color:#45634c;border-radius:15px;
+}
+.compact-status #next-window{color:#9edbb2;border-color:#355345}
+.holiday-greeting{
+  display:flex;align-items:center;gap:12px;margin:0 0 10px;padding:9px 13px;
+  border:1px solid #73533a;border-radius:12px;
+  background:linear-gradient(100deg,#5d202d66,#76552230 55%,#174b3566);
+  box-shadow:inset 0 1px #ffffff0a,0 8px 22px #0002;
+}
+.holiday-greeting b{display:block;color:#f3d79c;font:9px 'DM Mono';letter-spacing:.12em}
+.holiday-greeting small{display:block;margin-top:3px;color:#c4cbbf;font-size:10px}
+.greeting-star,.greeting-spark{color:var(--gold);font-size:18px}
+.greeting-spark{margin-left:auto;color:#b9e8d0}
+.overview-strip>div{
+  background:linear-gradient(145deg,#18261f,#111a17);
+  border-color:#304b3c;border-radius:11px;
+}
+.overview-strip span{color:#b2b9a7}
+.overview-strip b{color:#f7f0df}
+.dash-card{
+  background:linear-gradient(145deg,#19271f,#111a17 78%);
+  border-color:#355243;border-radius:15px;
+  box-shadow:0 10px 28px #0003,inset 0 1px #ffffff08;
+  position:relative;overflow:hidden;
+}
+.dash-card:before{
+  content:"";position:absolute;left:14px;right:14px;top:0;height:2px;
+  background:linear-gradient(90deg,transparent,#c64e5d,#e7bd72,#70bd8c,transparent);
+  opacity:.75;
+}
+.dash-heading .eyebrow{color:#e7bd72}
+.live-tag{color:#9be0b1;border-color:#477354;background:#183324}
+.signal-tag{color:#f0c987;border-color:#80633b;background:#3a2b1b}
+.region-tag{color:#b9d8c0;border-color:#45634e}
+.card-link,.expand-details summary,.dashboard-footer summary{color:#9edbb2}
+.card-subtitle{color:#aebcaf}
+.signal-panel .tracker-preview{
+  min-height:0;font-size:11px;line-height:1.45;color:#e8eee5;
+}
+.signal-panel .tracker-preview .muted{font-size:11px;color:#b8c5b9}
+.preview-line,.entry-preview{background:#0c1712;border:1px solid #243c2e}
+.preview-line i,.dot{background:#d87578;box-shadow:0 0 10px #d8757866}
+.community-card{background:#0e1914;border-color:#34513e}
+.community-text{color:#f2eee4}
+.community-meta{border-color:#2b4335}
+.community-meta a{color:#9edbb2}
+.creator-posts .empty{
+  padding:10px 12px;min-height:0;font-size:10px;line-height:1.4;
+  border-color:#49634e;background:#0e1914;color:#bdc9bc;
+}
+.prediction-panel{
+  background:linear-gradient(145deg,#38212a,#1c1b19 70%,#18291f);
+  border-color:#80504a;
+}
+.prediction-title{color:#f7e8ce}
+.prediction-footer span{color:#f0c987}
+.entries-panel .table-wrap{border-color:#355243}
+th{background:#1a2b22}
+td{border-color:#2b4335}
+.dashboard-footer{background:#101a15;border-color:#304b3c}
+.dashboard-footer a{color:#9edbb2}
+#error{color:#f19a9d}
+@media(max-width:700px){
+  .topbar{height:48px}
+  .holiday-note{font-size:7px;letter-spacing:.06em}
+  .dashboard-wrap{padding:10px 10px 20px}
+  .dashboard-heading{gap:8px;margin-bottom:8px}
+  .dashboard-heading h1{font-size:23px;line-height:1.02}
+  .dashboard-heading .eyebrow{font-size:7px;letter-spacing:.08em}
+  .compact-status{width:46%;padding:7px 8px}
+  .compact-status small{font-size:7px}
+  .holiday-greeting{padding:7px 9px;gap:8px;margin-bottom:7px}
+  .holiday-greeting b{font-size:8px}
+  .holiday-greeting small{font-size:8px}
+  .greeting-star,.greeting-spark{font-size:14px}
+  .overview-strip{margin-bottom:7px;gap:5px}
+  .overview-strip>div{padding:6px 7px}
+  .overview-strip span{font-size:6px}
+  .overview-strip b{font-size:10px}
+  .dashboard-grid{gap:7px}
+  .dash-card{padding:9px;border-radius:12px}
+  .dash-heading h2{font-size:12px}
+  .card-subtitle{font-size:7px;margin:4px 0 6px}
+  .signal-panel .tracker-preview,.signal-panel .tracker-preview .muted{font-size:9px}
+  .creator-posts{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  .creator-panel{min-height:0}
+  .creator-panel .empty{max-width:none;width:100%;padding:9px 10px}
+  .community-card-body{padding:6px;gap:5px}
+  .community-text{font-size:7px;-webkit-line-clamp:2}
+  .community-meta time,.community-meta a{font-size:6px}
+  .community-image,.community-image img{max-height:44px}
+  .creator-updated{font-size:6px;margin-top:5px}
+  .prediction-title{font-size:11px;margin:8px 0 4px}
+  .prediction-reason{font-size:7px}
+  .prediction-footer{padding-top:6px}
+  .prediction-footer span,.prediction-footer a{font-size:6px}
+  .entries-panel .card-subtitle{margin-bottom:5px}
+  .entry-preview{padding:5px;font-size:7px}
+  .entry-preview small{font-size:6px}
+  .expand-details{margin-top:6px;padding-top:5px}
+  .expand-details summary{font-size:7px}
+  .dashboard-footer{margin-top:7px;padding:9px 11px}
+}
+@media(max-width:380px){
+  .holiday-note{display:none}
+  .dashboard-heading h1{font-size:21px}
+  .compact-status{width:44%}
+}
