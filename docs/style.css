@@ -328,3 +328,34 @@ td{border-color:#2b4335}
   .dashboard-heading h1{font-size:21px}
   .compact-status{width:44%}
 }
+
+
+/* Layout correction: use both columns instead of leaving a dead half-row */
+.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.signal-panel{grid-column:1;grid-row:1}
+.prediction-panel{grid-column:2;grid-row:1}
+.creator-panel{grid-column:1/-1;grid-row:2}
+.entries-panel{grid-column:1/-1;grid-row:3}
+.creator-posts>.empty{grid-column:1/-1;width:100%;max-width:none}
+.creator-posts:has(>.empty){grid-template-columns:minmax(0,1fr)}
+.signal-panel,.prediction-panel{min-height:100%}
+@media(max-width:700px){
+  .dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .signal-panel{grid-column:1;grid-row:1}
+  .prediction-panel{grid-column:2;grid-row:1}
+  .creator-panel{grid-column:1/-1;grid-row:2}
+  .entries-panel{grid-column:1/-1;grid-row:3}
+  .creator-posts>.empty{grid-column:1/-1;width:100%;max-width:none}
+  .creator-posts:has(>.empty){grid-template-columns:minmax(0,1fr)}
+  .creator-panel .empty{padding:12px 14px;text-align:left}
+  .signal-panel,.prediction-panel{min-height:155px}
+  .prediction-title{font-size:clamp(11px,3.1vw,14px)}
+  .prediction-reason{font-size:8px}
+}
+@media(max-width:360px){
+  .signal-panel,.prediction-panel{min-height:165px}
+  .dash-card{padding:8px}
+}
+/* Slightly more visual life without adding bulky decoration */
+.dash-card{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+@media(hover:hover){.dash-card:hover{transform:translateY(-2px);border-color:#64836a;box-shadow:0 14px 32px #0005,inset 0 1px #ffffff10}}
