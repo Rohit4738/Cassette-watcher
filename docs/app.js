@@ -30,12 +30,24 @@ function renderCreatorPosts(posts, feedError) {
 }
 function renderSignals(items) {
   const target = $("signal-list");
-  if (!items?.length) { target.innerHTML = '<div class="empty">No new public catalog changes in the latest recorded scan.</div>'; return; }
+  const preview = $("signal-preview");
+  if (!items?.length) {
+    preview.innerHTML = '<span class="muted">No new catalog changes in the latest scan.</span>';
+    target.innerHTML = '<div class="empty">No new public catalog changes in the latest recorded scan.</div>';
+    return;
+  }
+  preview.innerHTML = items.slice(0,2).map(x => '<div class="preview-line"><i></i><span>' + esc(x.message) + '</span></div>').join("");
   target.innerHTML = items.slice(0,20).map(x => '<article class="signal"><span class="dot"></span><div><strong>' + esc(x.message) + '</strong><p>' + esc(x.region) + ' · ' + esc(x.type) + (x.productId ? ' · ID ' + esc(x.productId) : '') + '</p></div><time>' + esc(fmt(x.at,"Asia/Kolkata")) + ' IST</time></article>').join("");
 }
 function renderRecords(items) {
   const target = $("record-list");
-  if (!items?.length) { target.innerHTML = '<tr><td colspan="6" class="empty">No promoted entries found.</td></tr>'; return; }
+  const preview = $("record-preview");
+  if (!items?.length) {
+    preview.innerHTML = '<span class="muted">No promoted entries found.</span>';
+    target.innerHTML = '<tr><td colspan="6" class="empty">No promoted entries found.</td></tr>';
+    return;
+  }
+  preview.innerHTML = items.slice(0,3).map(x => '<div class="entry-preview"><span>' + esc(x.title) + '</span><small>' + esc(x.region) + '</small></div>').join("");
   target.innerHTML = items.map(x => {
     const detected = x.firstDetectedAt;
     const recent = detected && (Date.now() - new Date(detected).getTime()) < 24 * 60 * 60 * 1000;
@@ -84,6 +96,5 @@ async function load() {
   } catch(e) { $("state").textContent = "Waiting for first run"; $("error").textContent = e.message; }
 }
 $("refresh").addEventListener("click",load);
-$("dismiss-toast").addEventListener("click",()=>$("prediction-toast").hidden=true);
 load();
 setInterval(load,60000);
