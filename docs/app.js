@@ -7,6 +7,19 @@ const fmt = (value, zone) => {
   return d.toLocaleString("en-IN", zone ? {timeZone:zone,dateStyle:"medium",timeStyle:"short"} : {dateStyle:"medium",timeStyle:"short"});
 };
 
+function renderCreatorPosts(posts, feedError) {
+  const target = $("creator-posts");
+  if (!posts?.length) {
+    target.innerHTML = '<div class="empty">' + esc(feedError || "No public uploads are available right now.") + '</div>';
+    $("creator-updated").textContent = "Source: VGaming public YouTube uploads feed.";
+    return;
+  }
+  target.innerHTML = posts.slice(0,3).map((post, index) => {
+    const thumb = post.thumbnail ? '<img src="' + esc(post.thumbnail) + '" alt="" loading="lazy">' : '<div class="creator-placeholder">VG</div>';
+    return '<article class="creator-card"><a class="creator-thumb" href="' + esc(post.url) + '" target="_blank" rel="noreferrer">' + thumb + '<span>▶</span></a><div class="creator-card-body"><small>UPLOAD ' + (index+1) + '</small><a class="creator-title" href="' + esc(post.url) + '" target="_blank" rel="noreferrer">' + esc(post.title) + '</a><time>' + esc(fmt(post.publishedAt,"Asia/Kolkata")) + ' IST</time></div></article>';
+  }).join("");
+  $("creator-updated").textContent = "Showing the 3 newest public uploads · Feed checked with the latest Epic scan.";
+}
 function renderSignals(items) {
   const target = $("signal-list");
   if (!items?.length) { target.innerHTML = '<div class="empty">No new public catalog changes in the latest recorded scan.</div>'; return; }
@@ -50,7 +63,7 @@ async function load() {
     $("checked").textContent = "Last actual feed check: " + fmt(status.lastCheckedAt || latest.scannedAt,"Asia/Kolkata") + " IST";
     $("entries").textContent = latest.records?.length ?? 0;
     $("signals-count").textContent = latest.signals?.length ?? 0;
-    renderSignals(latest.signals || []); renderRecords(latest.records || []);
+    renderSignals(latest.signals || []); renderRecords(latest.records || []); renderCreatorPosts(latest.youtubePosts || [], latest.youtubeFeedError);
     $("next-window").textContent = "Continuous monitoring: 24 hours a day · Every 5 minutes";
     const mysteryFallback = (latest.records || []).find(x => /mystery|secret game/i.test(x.title || ""));
     const candidate = latest.suspectedFreeGame || (mysteryFallback ? {
