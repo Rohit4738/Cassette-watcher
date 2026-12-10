@@ -135,43 +135,82 @@ def get_region(code, label):
 
 
 
-YOUTUBE_CHANNEL_ID = "UCK3N1j_aitpxH_dDGa6itWQ"
-YOUTUBE_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=" + YOUTUBE_CHANNEL_ID
+YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@vgaming4/posts"
 
 
-def get_latest_youtube_posts():
-    """Read the three newest public uploads from VGaming's official YouTube RSS feed."""
-    req = Request(YOUTUBE_FEED, headers={
-        "User-Agent": "CassetteWatcher/1.0 (public YouTube channel feed)",
-        "Accept": "application/atom+xml, application/xml, text/xml",
+def extract_initial_data(page):
+    """Extract YouTube's embedded initial JSON without evaluating page scripts."""
+    import re
+    match = re.search(r"(?:var\s+)?ytInitialData\s*=\s*", page)
+    if not match:
+        raise ValueError("YouTube did not include public Posts page data")
+    start = page.find("{", match.end())
+    if start < 0:
+        raise ValueError("YouTube Posts page data was malformed")
+    depth, quoted, escaped = 0, False, False
+    for index in range(start, len(page)):
+        char = page[index]
+        if quoted:
+            if escaped: escaped = False
+            elif char == "\\": escaped = True
+            elif char == '"': quoted = False
+            continue
+        if char == '"': quoted = True
+        elif char == "{": depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0: return json.loads(page[start:index + 1])
+    raise ValueError("YouTube Posts page JSON was incomplete")
+
+
+def _text_value(value):
+    if not isinstance(value, dict): return ""
+    if value.get("simpleText"): return value["simpleText"]
+    return "".join(run.get("text", "") for run in value.get("runs", []) if isinstance(run, dict))
+
+
+def get_latest_community_posts():
+    """Read VGaming's newest public Community posts from its Posts tab."""
+    req = Request(YOUTUBE_CHANNEL_URL, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     })
-    with urlopen(req, timeout=20) as response:
-        root = ET.fromstring(response.read())
-    ns = {
-        "atom": "http://www.w3.org/2005/Atom",
-        "yt": "http://www.youtube.com/xml/schemas/2015",
-        "media": "http://search.yahoo.com/mrss/",
-    }
-    posts = []
-    for entry in root.findall("atom:entry", ns)[:3]:
-        video_id = entry.findtext("yt:videoId", default="", namespaces=ns)
-        title = entry.findtext("atom:title", default="Untitled upload", namespaces=ns)
-        published = entry.findtext("atom:published", default="", namespaces=ns)
-        link_el = entry.find("atom:link[@rel='alternate']", ns)
-        link = link_el.get("href") if link_el is not None else (
-            "https://www.youtube.com/watch?v=" + video_id if video_id else "https://www.youtube.com/@vgaming4"
-        )
-        group = entry.find("media:group", ns)
-        description = group.findtext("media:description", default="", namespaces=ns) if group is not None else ""
-        thumb_el = group.find("media:thumbnail", ns) if group is not None else None
-        thumbnail = thumb_el.get("url") if thumb_el is not None else (
-            "https://i.ytimg.com/vi/" + video_id + "/hqdefault.jpg" if video_id else None
-        )
+    with urlopen(req, timeout=25) as response:
+        page = response.read().decode("utf-8", errors="replace")
+    data = extract_initial_data(page)
+    renderers = []
+    def walk(node):
+        if isinstance(node, dict):
+            renderer = node.get("backstagePostRenderer")
+            if isinstance(renderer, dict): renderers.append(renderer)
+            for value in node.values(): walk(value)
+        elif isinstance(node, list):
+            for value in node: walk(value)
+    walk(data)
+    posts, seen = [], set()
+    for item in renderers:
+        post_id = item.get("postId")
+        if not post_id or post_id in seen: continue
+        seen.add(post_id)
+        attachment = item.get("backstageAttachment") or {}
+        image_data = (attachment.get("backstageImageRenderer") or {}).get("image") or {}
+        images = list(dict.fromkeys(t.get("url") for t in image_data.get("thumbnails") or [] if t.get("url")))
+        poll = []
+        poll_renderer = attachment.get("pollRenderer") or {}
+        for option in poll_renderer.get("choices") or []:
+            choice = _text_value(option.get("text") or option.get("textContent") or {})
+            if choice: poll.append(choice)
         posts.append({
-            "videoId": video_id, "title": title, "publishedAt": published,
-            "url": link, "thumbnail": thumbnail, "description": description[:240],
+            "postId": post_id, "text": _text_value(item.get("contentText")),
+            "publishedText": _text_value(item.get("publishedTimeText")),
+            "url": "https://www.youtube.com/post/" + post_id,
+            "images": images[-4:], "pollChoices": poll,
         })
+        if len(posts) == 3: break
+    if not posts: raise ValueError("No public Community posts were found on VGaming's Posts tab")
     return posts
+
 
 def fingerprint(record):
     keys = ("title", "description", "offerType", "pageSlug", "keyImages",
@@ -195,13 +234,13 @@ def main():
     first_seen = old_state.get("firstSeenAt", {})
 
     records, errors = [], []
-    youtube_posts = previous_latest.get("youtubePosts", [])
-    youtube_error = None
+    community_posts = previous_latest.get("communityPosts", [])
+    community_error = None
     try:
-        youtube_posts = get_latest_youtube_posts()
+        community_posts = get_latest_community_posts()
     except Exception as exc:
-        youtube_error = f"VGaming YouTube feed: {type(exc).__name__}: {exc}"
-        print(youtube_error, file=sys.stderr)
+        community_error = f"VGaming Community posts: {type(exc).__name__}: {exc}"
+        print(community_error, file=sys.stderr)
     for code, label in REGIONS:
         try:
             records.extend(get_region(code, label))
@@ -293,13 +332,13 @@ def main():
         "records": sorted(records, key=lambda r: (r["region"], r["title"].lower())),
         "signals": signals,
         "suspectedFreeGame": suspected,
-        "youtubePosts": youtube_posts,
-        "youtubeFeedError": youtube_error,
+        "communityPosts": community_posts,
+        "communityPostsError": community_error,
         "errors": errors,
         "source": BASE,
         "note": "Epic timestamps are shown only when present in public catalog metadata. First detected is Cassette Watcher's observation time.",
     }
-    comparable = lambda obj: {k: obj.get(k) for k in ("records", "signals", "errors", "youtubePosts", "youtubeFeedError")}
+    comparable = lambda obj: {k: obj.get(k) for k in ("records", "signals", "errors", "communityPosts", "communityPostsError")}
     if comparable(latest) != comparable(previous_latest) or not latest_path.exists():
         latest_path.write_text(json.dumps(latest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
