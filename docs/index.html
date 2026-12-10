@@ -4,56 +4,73 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0d12">
-  <meta name="description" content="Community-built monitor for public Epic Games Store giveaway catalog changes.">
-  <title>Cassette Watcher · Epic Giveaway Monitor</title>
+  <meta name="description" content="Cassette Watcher: Epic promotions and VGaming Community post monitor.">
+  <title>Cassette Watcher · Live Dashboard</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dashboard-page">
   <header class="topbar">
     <a class="brand" href="./"><span class="mark">C</span> CASSETTE<span>WATCHER</span></a>
-    <div class="top-right"><i></i> LIVE FEED MONITOR <button id="refresh">↻ Refresh</button></div>
+    <div class="top-right"><i></i><span>LIVE MONITOR</span><button id="refresh">↻ Refresh</button></div>
   </header>
-  <main class="wrap">
-    <section class="hero">
-      <div><p class="eyebrow">EPIC GAMES · GIVEAWAY INTELLIGENCE</p>
-        <h1>Catch the change.<br><em>Before the reveal.</em></h1>
-        <p class="intro">Watching Epic's public promotions feed every five minutes, 24 hours a day. Public catalog clues only, not private leaks.</p>
-      </div>
-      <div class="status"><b id="state">Waiting for data</b><small id="checked">No scan recorded yet</small><small id="next-window">Next scan window: 24/7 · Every 5 minutes</small></div>
+  <main class="wrap dashboard-wrap">
+    <section class="dashboard-heading">
+      <div><p class="eyebrow">YOUR MONITORING HUB</p><h1>Everything.<br><em>At a glance.</em></h1></div>
+      <div class="status compact-status"><b id="state">Waiting for data</b><small id="checked">No scan recorded yet</small><small id="next-window">24/7 · Every 5 minutes</small></div>
     </section>
-    <section class="stats">
-      <article><label>CATALOG ENTRIES</label><strong id="entries">—</strong><small>Promoted entries detected</small></article>
-      <article><label>LATEST SIGNALS</label><strong id="signals-count">—</strong><small>Changes in latest scan</small></article>
-      <article><label>REGIONS</label><strong>IN + US</strong><small>India and United States</small></article>
-      <article><label>SCAN WINDOW</label><strong>5 MIN</strong><small>24 hours a day, every 5 minutes</small></article>
+
+    <section class="overview-strip">
+      <div><span>EPIC ENTRIES</span><b id="entries">—</b></div>
+      <div><span>NEW SIGNALS</span><b id="signals-count">—</b></div>
+      <div><span>REGIONS</span><b>IN + US</b></div>
+      <div><span>SCAN RATE</span><b>5 MIN</b></div>
     </section>
-    <section class="section"><div class="heading"><div><p class="eyebrow">CHANGE DETECTION</p><h2>Latest signals</h2></div><small>New and changed public data</small></div>
-      <div id="signal-list" class="signal-list"><div class="empty">Waiting for the first monitoring run.</div></div>
+
+    <section class="dashboard-grid">
+      <article class="dash-card signal-panel">
+        <div class="dash-heading"><div><p class="eyebrow">EPIC GAMES STORE</p><h2>Latest signals</h2></div><span class="live-tag">LIVE</span></div>
+        <p class="card-subtitle">New or changed public catalog data</p>
+        <div id="signal-preview" class="tracker-preview">Waiting for latest scan…</div>
+        <details class="expand-details"><summary>View signal history</summary><div id="signal-list" class="signal-list"><div class="empty">No signals yet.</div></div></details>
+      </article>
+
+      <article class="dash-card creator-panel">
+        <div class="dash-heading"><div><p class="eyebrow">CREATOR WATCH</p><h2>VGaming posts</h2></div><a class="card-link" href="https://www.youtube.com/@vgaming4/posts" target="_blank" rel="noreferrer">Open posts ↗</a></div>
+        <p class="card-subtitle">Latest 3 public Community posts</p>
+        <div id="creator-posts" class="creator-posts"><div class="empty">Loading Community posts…</div></div>
+        <small id="creator-updated" class="creator-updated">Source: VGaming Posts tab.</small>
+      </article>
+
+      <article class="dash-card prediction-panel" id="prediction-toast" aria-live="polite">
+        <div class="dash-heading"><div><p class="eyebrow">GIVEAWAY INTELLIGENCE</p><h2>Potential free game</h2></div><span class="signal-tag">UNCONFIRMED</span></div>
+        <b id="prediction-title" class="prediction-title">Waiting for public clues…</b>
+        <p id="prediction-reason" class="prediction-reason">Cassette Watcher will show its best public-feed clue here.</p>
+        <div class="prediction-footer"><span id="prediction-confidence">UNCONFIRMED</span><a id="prediction-link" href="#" target="_blank" rel="noreferrer" hidden>View on Epic ↗</a></div>
+      </article>
+
+      <article class="dash-card entries-panel">
+        <div class="dash-heading"><div><p class="eyebrow">EPIC PROMOTIONS FEED</p><h2>Tracked entries</h2></div><span class="region-tag">IN / US</span></div>
+        <p class="card-subtitle">Catalog entries currently visible to the monitor</p>
+        <div id="record-preview" class="tracker-preview">Loading tracked entries…</div>
+        <details class="expand-details"><summary>View all entries and timestamps</summary>
+          <div class="table-wrap"><table><thead><tr><th>GAME / ENTRY</th><th>REGION</th><th>EPIC ADDED</th><th>EPIC UPDATED</th><th>FIRST DETECTED</th><th>STORE</th></tr></thead><tbody id="record-list"><tr><td colspan="6" class="empty">No data published yet.</td></tr></tbody></table></div>
+        </details>
+      </article>
     </section>
-    <section class="section creator-section"><div class="heading"><div><p class="eyebrow">CREATOR WATCH</p><h2>VGaming · Community posts</h2></div><a class="channel-link" href="https://www.youtube.com/@vgaming4" target="_blank" rel="noreferrer">Open channel ↗</a></div>
-      <div id="creator-posts" class="creator-posts"><div class="empty">Loading latest Community posts…</div></div>
-      <small id="creator-updated" class="creator-updated">Latest three public posts from VGaming’s Posts tab.</small>
-    </section>
-    <section class="section"><div class="heading"><div><p class="eyebrow">MONITORING NOTES</p><h2>What the feed reveals</h2></div><small>Public metadata, not private backend access</small></div>
-      <div class="info-grid">
-        <article><b>Epic timestamps</b><p>Creation and last-modified dates appear only when Epic includes them in its public catalog response. Missing dates are shown as unavailable.</p></article>
-        <article><b>First detected</b><p>This is when Cassette Watcher first saw an entry. It is not the time Epic created it.</p></article>
-        <article><b>Prediction signal</b><p>Upcoming 100% offers and mystery placeholders can be clues. A clue is not confirmation of the next mystery giveaway.</p></article>
-      </div>
-    </section>
-    <section class="section tracker-section"><div class="heading"><div><p class="eyebrow">PROMOTIONS FEED</p><h2>Tracked entries</h2></div><small>Epic metadata and watcher detection, shown separately</small></div>
-      <div class="table-wrap"><table><thead><tr><th>GAME / ENTRY</th><th>REGION</th><th>EPIC ADDED</th><th>EPIC UPDATED</th><th>FIRST DETECTED</th><th>STORE</th></tr></thead><tbody id="record-list"><tr><td colspan="6" class="empty">No data published yet.</td></tr></tbody></table></div>
-    </section>
-    <footer><b>Monitoring schedule & limitations</b><p>GitHub Actions is scheduled every five minutes, 24 hours a day, every day. GitHub may delay scheduled runs during busy periods. Manual runs are also available. Epic may omit creation and modification timestamps from public responses, in which case the dashboard cannot display them.</p>
-      <p>Source: <a href="https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&amp;country=IN&amp;allowCountries=IN" target="_blank" rel="noreferrer">Epic public promotions feed</a> · <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">GitHub Actions</a></p><small id="error"></small>
+
+    <footer class="dashboard-footer">
+      <details><summary>Monitoring details and limitations</summary>
+        <div class="footer-grid">
+          <p><b>Epic timestamps:</b> Creation and modification dates appear only when Epic includes them in public catalog metadata.</p>
+          <p><b>First detected:</b> When Cassette Watcher first saw an entry. It is not Epic's creation time.</p>
+          <p><b>Predictions:</b> Upcoming 100% offers and mystery placeholders are clues, not confirmation.</p>
+          <p><b>Schedule:</b> GitHub Actions is scheduled every five minutes, 24/7. GitHub may delay scheduled runs.</p>
+        </div>
+        <p>Sources: <a href="https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&amp;country=IN&amp;allowCountries=IN" target="_blank" rel="noreferrer">Epic public promotions feed</a> · <a href="https://github.com/Rohit4738/Cassette-watcher/actions" target="_blank" rel="noreferrer">GitHub Actions runs</a></p>
+      </details>
+      <small id="error"></small>
     </footer>
   </main>
-  <aside id="prediction-toast" class="prediction-toast" hidden aria-live="polite">
-    <div class="toast-top"><span class="eyebrow">POTENTIAL FREE GAME</span><button id="dismiss-toast" aria-label="Dismiss notification">×</button></div>
-    <b id="prediction-title">Waiting for public clues…</b>
-    <p id="prediction-reason">Cassette Watcher will show its best public-feed clue here.</p>
-    <div class="toast-bottom"><span id="prediction-confidence">UNCONFIRMED</span><a id="prediction-link" href="#" target="_blank" rel="noreferrer" hidden>View Epic ↗</a></div>
-  </aside>
   <script src="app.js"></script>
 </body>
 </html>
