@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import sys
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode
@@ -133,6 +134,45 @@ def get_region(code, label):
     return records
 
 
+
+YOUTUBE_CHANNEL_ID = "UCK3N1j_aitpxH_dDGa6itWQ"
+YOUTUBE_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=" + YOUTUBE_CHANNEL_ID
+
+
+def get_latest_youtube_posts():
+    """Read the three newest public uploads from VGaming's official YouTube RSS feed."""
+    req = Request(YOUTUBE_FEED, headers={
+        "User-Agent": "CassetteWatcher/1.0 (public YouTube channel feed)",
+        "Accept": "application/atom+xml, application/xml, text/xml",
+    })
+    with urlopen(req, timeout=20) as response:
+        root = ET.fromstring(response.read())
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+        "media": "http://search.yahoo.com/mrss/",
+    }
+    posts = []
+    for entry in root.findall("atom:entry", ns)[:3]:
+        video_id = entry.findtext("yt:videoId", default="", namespaces=ns)
+        title = entry.findtext("atom:title", default="Untitled upload", namespaces=ns)
+        published = entry.findtext("atom:published", default="", namespaces=ns)
+        link_el = entry.find("atom:link[@rel='alternate']", ns)
+        link = link_el.get("href") if link_el is not None else (
+            "https://www.youtube.com/watch?v=" + video_id if video_id else "https://www.youtube.com/@vgaming4"
+        )
+        group = entry.find("media:group", ns)
+        description = group.findtext("media:description", default="", namespaces=ns) if group is not None else ""
+        thumb_el = group.find("media:thumbnail", ns) if group is not None else None
+        thumbnail = thumb_el.get("url") if thumb_el is not None else (
+            "https://i.ytimg.com/vi/" + video_id + "/hqdefault.jpg" if video_id else None
+        )
+        posts.append({
+            "videoId": video_id, "title": title, "publishedAt": published,
+            "url": link, "thumbnail": thumbnail, "description": description[:240],
+        })
+    return posts
+
 def fingerprint(record):
     keys = ("title", "description", "offerType", "pageSlug", "keyImages",
             "categories", "currentOffers", "upcomingOffers", "epicCreatedAt", "epicUpdatedAt")
@@ -155,6 +195,13 @@ def main():
     first_seen = old_state.get("firstSeenAt", {})
 
     records, errors = [], []
+    youtube_posts = previous_latest.get("youtubePosts", [])
+    youtube_error = None
+    try:
+        youtube_posts = get_latest_youtube_posts()
+    except Exception as exc:
+        youtube_error = f"VGaming YouTube feed: {type(exc).__name__}: {exc}"
+        print(youtube_error, file=sys.stderr)
     for code, label in REGIONS:
         try:
             records.extend(get_region(code, label))
@@ -246,11 +293,13 @@ def main():
         "records": sorted(records, key=lambda r: (r["region"], r["title"].lower())),
         "signals": signals,
         "suspectedFreeGame": suspected,
+        "youtubePosts": youtube_posts,
+        "youtubeFeedError": youtube_error,
         "errors": errors,
         "source": BASE,
         "note": "Epic timestamps are shown only when present in public catalog metadata. First detected is Cassette Watcher's observation time.",
     }
-    comparable = lambda obj: {k: obj.get(k) for k in ("records", "signals", "errors")}
+    comparable = lambda obj: {k: obj.get(k) for k in ("records", "signals", "errors", "youtubePosts", "youtubeFeedError")}
     if comparable(latest) != comparable(previous_latest) or not latest_path.exists():
         latest_path.write_text(json.dumps(latest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
